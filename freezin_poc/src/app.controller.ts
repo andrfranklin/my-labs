@@ -10,7 +10,7 @@ export class AppController {
     return this.appService.instantProcessTask();
   }
 
-  @Get('hell')
+  @Get('blocking')
   async longProcessTask(): Promise<string> {
     return this.appService.longProcessTask();
   }
